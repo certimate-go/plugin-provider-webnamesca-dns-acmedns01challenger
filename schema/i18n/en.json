@@ -1,0 +1,7 @@
+{
+  "plugin.webnamesca-dns.name": "webnames.ca",
+  "plugin.webnamesca-dns.description": "ACME DNS-01 via webnames.ca.",
+  "plugin.webnamesca-dns.access.apiUser": "API username",
+  "plugin.webnamesca-dns.access.apiKey": "API key",
+  "plugin.webnamesca-dns.config.httpTimeout": "API request timeout in seconds"
+}

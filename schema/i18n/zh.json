@@ -1,0 +1,7 @@
+{
+  "plugin.webnamesca-dns.name": "webnames.ca",
+  "plugin.webnamesca-dns.description": "通过 webnames.ca 完成 ACME DNS-01 验证。",
+  "plugin.webnamesca-dns.access.apiUser": "API 用户",
+  "plugin.webnamesca-dns.access.apiKey": "API 密钥",
+  "plugin.webnamesca-dns.config.httpTimeout": "HTTP 超时"
+}
